@@ -97,7 +97,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 ## 1. Thông tin người nộp
 
 - Họ và tên: Đàm Hồng Thái
-- Mã học viên: 2A20603927
+- Mã học viên: 2A202603927
 - Lớp: L3-Track01
 - Bài đã chọn: A · Keeply
 
